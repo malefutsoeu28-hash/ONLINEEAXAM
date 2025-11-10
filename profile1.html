@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>User Profile - Online Examination System</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f2f6fc;
+    }
+
+    header {
+      background-color: #2980b9;
+      color: white;
+      text-align: center;
+      padding: 15px 0;
+      font-size: 24px;
+      font-weight: bold;
+      box-shadow: 0 3px 6px rgba(0, 0, 0, 0.2);
+    }
+
+    .container {
+      max-width: 600px;
+      margin: 50px auto;
+      background: white;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    }
+
+    h2 {
+      text-align: center;
+      color: #2c3e50;
+      margin-bottom: 25px;
+    }
+
+    form label {
+      display: block;
+      margin-bottom: 8px;
+      font-weight: bold;
+    }
+
+    form input, form select {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+    }
+
+    form button {
+      width: 100%;
+      background-color: #2980b9;
+      color: white;
+      border: none;
+      padding: 12px;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background-color 0.3s;
+    }
+
+    form button:hover {
+      background-color: #1f6391;
+    }
+
+    .back-link {
+      display: block;
+      text-align: center;
+      margin-top: 20px;
+      font-size: 14px;
+    }
+
+    .back-link a {
+      color: #2980b9;
+      text-decoration: none;
+    }
+
+    .back-link a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    Online Examination System - Profile
+  </header>
+
+  <div class="container">
+    <h2>User Profile</h2>
+
+    <form action="dashboard.html" method="post">
+      <label for="fullname">Full Name</label>
+      <input type="text" id="fullname" name="fullname" value="Itumeleng Lechesa" required>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" value="itumeleng@gamil.com" required>
+
+      <label for="username">Username</label>
+      <input type="text" id="username" name="username" value="itumelengL" required>
+
+      <label for="role">Role</label>
+      <select id="role" name="role" required>
+        <option value="student" selected>Student</option>
+        <option value="admin">Administrator</option>
+        <option value="examiner">Examiner</option>
+      </select>
+
+      <label for="password">New Password</label>
+      <input type="password" id="password" name="password" placeholder="Enter new password">
+
+      <button type="submit">Update Profile</button>
+    </form>
+
+    <div class="back-link">
+      <a href="dashboard.html">← Back to Dashboard</a>
+    </div>
+  </div>
+
+</body>
+</html>
